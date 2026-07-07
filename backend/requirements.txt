@@ -1,0 +1,16 @@
+setuptools
+wheel
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+nltk==3.9.1
+numpy<2.0
+requests
+python-dotenv
+google-generativeai
+openai
+aiofiles
+pymongo
+pymongo[srv]
+PyJWT==2.8.0
+firebase-admin==6.5.0
